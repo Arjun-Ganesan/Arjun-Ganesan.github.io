@@ -10,7 +10,7 @@ permalink: /about/
     Hello, I am Arjun Ganesan, a senior at Centreville High School in Clifton, Virginia. I am a student aspiring to pursue biomedical or computer/electrical engineering with a minor in computer science. 
   </div>
 
-  <img src="{{Arjun-Ganesan.github.io}}/IMG_20250831_103122.jpg" alt="My Photo" width="150px" style="border-radius:15px;">
+  <img src="{{Arjun-Ganesan.github.io}}/wmremove-transformed.png" alt="My Photo" width="150px" style="border-radius:15px;">
 </div>
 
 ### Academic Profile
